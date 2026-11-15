@@ -28,7 +28,7 @@ See `docs/`, `bigpickle.md`, and `Goley_Emulator_Mimari.md` for details.
 
 ## Thanks
 
-@uintptr, @Özkan Çırak, @WlayerX
+@uintptr, @WlayerX
 
 ## License
 
